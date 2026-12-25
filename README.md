@@ -18,6 +18,9 @@ Changes from upstream, and nothing else:
 - `patches/0005-ergeon-private-documents-by-default.patch`: new documents start with admin-only
   visibility, so only the owner, recipients and team admins see them until the owner widens it.
   Templates keep the team default.
+- `patches/0006-ergeon-sentry-error-reporting.patch`: browser and server errors are reported to
+  Sentry when `NEXT_PUBLIC_SENTRY_DSN` is set, with signing-link tokens, query strings and emails
+  removed first. Without it nothing is sent.
 - `public/`: Ergeon favicons, web manifest and link-preview image, copied over `apps/remix/public/`.
 
 Build: `make docker-build` clones upstream at the pinned tag, applies the patches, copies `public/`
